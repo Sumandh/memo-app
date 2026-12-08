@@ -1,0 +1,205 @@
+@charset "utf-8";
+
+html {
+  font-size: 62.5%;
+}
+body {
+  line-height: 1.5;
+  font-size: 1.6rem;
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", Meiryo, sans-serif;
+  text-align: center;
+
+  background-image: url("../img/annapurna.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+header,
+main,
+footer,
+h1,
+h2,
+h3,
+p,
+div,
+table,
+.field,
+.btn-area,
+.filler01 {
+  margin: 0.5em 0em 0em 0em;
+  padding: 0.1em;
+}
+
+th,
+td {
+  line-height: 1.2em;
+  padding: 0.1em;
+}
+
+h1 {
+  color: rgb(0, 204, 255);
+}
+
+h2 {
+  color: rgb(50, 199, 82);
+  font-weight: 1000;
+}
+
+.field01 {
+  position: relative;
+  height: 5em;
+}
+
+.field02 {
+  position: relative;
+  height: 14em;
+}
+
+label {
+  position: absolute;
+  left: 0.5em;
+  color: rgb(242, 229, 248);
+  font-weight: 1000;
+}
+
+label::after {
+  margin-left: 1em;
+  padding: 0px 6px 0px 6px;
+  border-radius: 4px;
+  font-size: 0.6em;
+  color: white;
+  background-color: #c44;
+  content: "必須";
+}
+
+textarea {
+  position: absolute;
+  top: 2em;
+  left: 3em;
+}
+
+textarea::placeholder {
+  color: rgb(215, 185, 230);
+}
+
+.btn-area {
+  margin-left: 3em;
+  text-align: left;
+}
+
+#save,
+#select,
+#del,
+#allClear {
+  padding: 0.5em;
+  border-radius: 0.3em;
+  color: whitesmoke;
+  font-size: 1em;
+  background: rgb(215, 185, 230);
+  cursor: pointer;
+}
+
+/* テーブルスタイル */
+table {
+  table-layout: fixed;
+  width: 80%;
+  margin-left: 3em;
+  border-collapse: collapse;
+  opacity: 0.9;
+}
+
+table th {
+  background: grey;
+  cursor: pointer;
+}
+
+table th,
+table td {
+  padding: 0.5em 0;
+  border: solid 0.1em #fff;
+  color: white;
+  text-align: center;
+}
+
+table tr {
+  background: rgb(215, 185, 230);
+}
+
+.width10 {
+  width: 10%;
+}
+
+.width15 {
+  width: 15%;
+}
+
+.width25 {
+  width: 25%;
+}
+
+.width50 {
+  width: 50%;
+}
+
+/* 削除アイコンのスタイル */
+.trash {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.trash img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.15s;
+}
+
+.trash:hover img {
+  transform: scale(1.15);
+}
+
+@media screen and (max-width: 480px) {
+  label {
+    left: 0.1em;
+  }
+
+  textarea {
+    left: 0.1em;
+  }
+
+  .btn-area {
+    margin-left: 0.1em;
+  }
+
+  table {
+    width: 100%;
+    margin-left: 0.1em;
+  }
+}
+
+.back {
+  text-align: left;
+}
+
+#btn99 {
+  padding: 0.5em;
+  border-radius: 0.3em;
+  color: whitesmoke;
+  font-size: 1.5em;
+  background: rgb(215, 185, 230);
+  cursor: pointer;
+}
+
+/* SweetAlert */
+.swal2-title,
+.swal2-content {
+  color: grey !important;
+  font-weight: bold !important;
+}
